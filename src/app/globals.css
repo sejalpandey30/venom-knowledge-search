@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f7f8f6;
+  --card: #ffffff;
+  --ink: #1c2420;
+  --mute: #5d6862;
+  --line: #dde2de;
+  --acc: #1f6b4f;
+  --acc-ink: #ffffff;
+  --warn: #8a5a00;
+  --warn-bg: #fff3d6;
+  --chip: #e8f0ec;
+  color-scheme: light;
+}
+
+:root.dark {
+  --bg: #121715;
+  --card: #1b221f;
+  --ink: #e8eeea;
+  --mute: #9aa7a0;
+  --line: #2c3631;
+  --acc: #58c79a;
+  --acc-ink: #07130d;
+  --warn: #f0c168;
+  --warn-bg: #3a2e12;
+  --chip: #24302a;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
